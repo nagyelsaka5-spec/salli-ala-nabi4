@@ -1,10 +1,13 @@
-const CACHE_NAME = 'salli-app-v2';
+const CACHE_NAME = 'salli-app-v3';
 const BASE = '/salli-ala-nabi4/';
 const ASSETS = [
   BASE,
   BASE + 'index.html',
   BASE + 'manifest.json',
-  BASE + 'icon.svg'
+  BASE + 'icon.svg',
+  BASE + 'icon-192.png',
+  BASE + 'icon-512.png',
+  BASE + 'manifest.webmanifest'
 ];
 
 self.addEventListener('install', (e) => {

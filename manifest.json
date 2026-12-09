@@ -1,18 +1,21 @@
 {
+  "id": "/salli-ala-nabi4/",
   "name": "صلِّ على النبي ﷺ",
   "short_name": "صلِّ على النبي",
-  "description": "تطبيق للأذكار اليومية والتسبيح ومواقيت الصلاة والقرآن الكريم",
+  "description": "أذكار وتسبيح ومواقيت الصلاة والقرآن الكريم والقبلة وتذكير بالصلاة على النبي ﷺ",
+  "lang": "ar",
+  "dir": "rtl",
   "start_url": "/salli-ala-nabi4/",
   "scope": "/salli-ala-nabi4/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#0d6efd",
+  "orientation": "portrait",
+  "background_color": "#030705",
+  "theme_color": "#040806",
+  "categories": ["lifestyle", "education"],
   "icons": [
-    {
-      "src": "https://flaticon.com",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }
